@@ -28,11 +28,14 @@
 
 ### / projects
 
-**VaultFloat**  
-local-first inventory tracking and valuation.
+**NIDS Dashboard**  
+network intrusion detection dashboard. university dissertation.
 
-**%%%**  
-network visibility, packet capture, and monitoring.
+**[Slate](https://github.com/rukyti/Slate)**  
+sticky-note task widget for daily, weekly and monthly goals. tauri, rust, svelte.
+
+**VaultFloat** · *on hold*  
+local-first CS inventory and asset tracking with valuation.
 
 **other**  
 small tools, experiments, and things that may or may not survive.
@@ -46,6 +49,7 @@ small tools, experiments, and things that may or may not survive.
   <img src="https://img.shields.io/badge/Python-111111?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-111111?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Rust-111111?style=flat&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Svelte-111111?style=flat&logo=svelte&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-111111?style=flat&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-111111?style=flat&logo=git&logoColor=white" />
 </p>
