@@ -34,7 +34,7 @@ network intrusion detection dashboard. university dissertation.
 <a href="https://github.com/rukyti/Slate"><img src="https://raw.githubusercontent.com/rukyti/Slate/main/src-tauri/icons/icon.png" width="20" height="20" align="center" alt=""> <strong>Slate</strong></a><br>
 sticky-note task widget for daily, weekly and monthly goals. tauri, rust, svelte.
 
-**VaultFloat** · *on hold*  
+<img src="./vaultfloat.svg" width="20" height="20" align="center" alt=""> <strong>VaultFloat</strong> · <em>on hold</em><br>
 local-first CS inventory and asset tracking with valuation.
 
 **other**  
