@@ -31,6 +31,10 @@
 **NIDS Dashboard**  
 network intrusion detection dashboard. university dissertation.
 
+<a href="https://github.com/rukyti/Slate">
+  <img src="https://raw.githubusercontent.com/rukyti/Slate/main/src-tauri/icons/icon.png" width="20" align="center" alt="">
+  <strong>Slate</strong>
+</a><br>
 **[Slate](https://github.com/rukyti/Slate)**  
 sticky-note task widget for daily, weekly and monthly goals. tauri, rust, svelte.
 
