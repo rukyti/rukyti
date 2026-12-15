@@ -57,7 +57,7 @@ small tools, experiments, and things that may or may not survive.
 ---
 
 <p align="center">
-  <code>somewhere between software and systems.</code>
+  <code>if not coding. climbing mountains</code>
 </p>
 
 <p align="center">
