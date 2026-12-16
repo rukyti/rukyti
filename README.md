@@ -29,7 +29,7 @@
 ### / projects
 
 **NIDS Dashboard**  
-network intrusion detection dashboard. university dissertation.python,shap+lime
+network intrusion detection dashboard. university dissertation. python, shap+lime
 
 <a href="https://github.com/rukyti/Slate"><img src="https://raw.githubusercontent.com/rukyti/Slate/main/src-tauri/icons/icon.png" width="20" height="20" align="center" alt=""> <strong>Slate</strong></a><br>
 sticky-note task widget for daily, weekly and monthly goals. tauri, rust, svelte.
