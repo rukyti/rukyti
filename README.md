@@ -28,7 +28,7 @@
 
 ### / projects
 
-<img src="./monocle.svg" width="16" align="absmiddle"> **NIDS Dashboard**  
+<img src="./monocle.svg" width="20" height="20" align="center" alt=""> <strong>NIDS Dashboard</strong><br>
 network intrusion detection dashboard. university dissertation. python, shap+lime.
 
 <a href="https://github.com/rukyti/Slate"><img src="https://raw.githubusercontent.com/rukyti/Slate/main/src-tauri/icons/icon.png" width="20" height="20" align="center" alt=""> <strong>Slate</strong></a><br>
